@@ -1,0 +1,138 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  overflow:hidden;
+  font-family:Georgia, serif;
+  background:black;
+  color:white;
+}
+
+/* FIELD */
+
+#scene{
+  position:relative;
+  width:100vw;
+  height:100vh;
+}
+
+.field{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+
+/* INSTRUCTION */
+
+.instruction{
+  position:absolute;
+  top:40px;
+  width:100%;
+  text-align:center;
+  font-size:24px;
+  letter-spacing:2px;
+  color:gold;
+  text-shadow:0 0 10px rgba(255,215,0,0.7);
+}
+
+/* BALL */
+
+#ball{
+  position:absolute;
+  width:90px;
+  bottom:100px;
+  left:80px;
+  cursor:pointer;
+  transition:transform 3s ease-in-out;
+}
+
+/* GOAL */
+
+#goal{
+  position:absolute;
+  right:100px;
+  bottom:180px;
+  width:120px;
+  height:120px;
+}
+
+/* ENVELOPE */
+
+#envelope-container{
+  position:absolute;
+  inset:0;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  visibility:hidden;
+}
+
+#envelope{
+  width:400px;
+  cursor:pointer;
+  animation:float 2s infinite ease-in-out;
+}
+
+@keyframes float{
+  0%{transform:translateY(0);}
+  50%{transform:translateY(-10px);}
+  100%{transform:translateY(0);}
+}
+
+/* INVITATION */
+
+#invite-popup{
+  position:fixed;
+  inset:0;
+  background:rgba(0,0,0,0.85);
+  display:none;
+  align-items:center;
+  justify-content:center;
+}
+
+.ticket{
+  position:relative;
+  width:90%;
+  max-width:700px;
+}
+
+.ticket-bg{
+  width:100%;
+}
+
+.ticket-content{
+  position:absolute;
+  inset:0;
+  font-family:'Cormorant Garamond', serif;
+  color:#f5e6b3;
+}
+
+
+
+/* PLACE LINK */
+
+.place-info{
+  position:absolute;
+  width:100%;
+  bottom:55px;
+  text-align:center;
+}
+
+.place-info a{
+  font-family:'Cormorant Garamond', serif;
+  font: size 28px;px;
+  letter-spacing:2px;
+  color:#f8e7b0;
+  text-decoration:none;
+  font-weight:400;
+
+  text-shadow:
+    0 0 12px rgba(255,215,0,0.25);
+
+  border-bottom:1px solid rgba(212,175,55,0.35);
+
+  padding-bottom:6px;
+}
